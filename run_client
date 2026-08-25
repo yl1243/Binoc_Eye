@@ -1,0 +1,2 @@
+rm src_folder/*
+python bionic_eye_device.py /Your/Path/To/IoT_Binoc_Eye myipaddress@127.0.0.1 select_a_module
